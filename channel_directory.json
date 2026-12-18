@@ -1,16 +1,9 @@
 {
-  "updated_at": "2026-12-17T02:56:39.651352",
+  "updated_at": "2026-12-18T02:56:53.181675",
   "platforms": {
     "telegram": [],
     "discord": [],
-    "whatsapp": [
-      {
-        "id": "54740029325547@lid",
-        "name": "Yaseen",
-        "type": "dm",
-        "thread_id": null
-      }
-    ],
+    "whatsapp": [],
     "whatsapp_cloud": [],
     "slack": [],
     "signal": [],
