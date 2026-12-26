@@ -1,9 +1,9 @@
 {
-  "last_report_path": "/root/.hermes/logs/curator/20261218-111654",
-  "last_run_at": "2026-12-18T11:16:54.599685+00:00",
-  "last_run_duration_seconds": 2.095989,
+  "last_report_path": "/root/.hermes/logs/curator/20261225-111841",
+  "last_run_at": "2026-12-25T11:18:41.585396+00:00",
+  "last_run_duration_seconds": 3.782884,
   "last_run_summary": "auto: no changes; llm: skipped (no candidates)",
   "last_run_summary_shown_at": null,
   "paused": false,
-  "run_count": 27
+  "run_count": 28
 }
